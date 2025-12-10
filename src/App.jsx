@@ -13,7 +13,6 @@ import Footer from './Pages/Home/Footer';
 import { Routes, Route } from 'react-router-dom';
 import Blogmainpage from './Pages/Blog/Blogmainpage';
 import Blogsdetailsmainpg from './Pages/Blog/Blogsdetailsmainpg';
-import PostDetails from './Pages/Blog/postDetails';
 import PostDetailsmainpg from './Pages/Blog/PostDetailsmainpg';
 import Signin from './Pages/Home/login'
 import Signup from './Pages/Home/Signup'
