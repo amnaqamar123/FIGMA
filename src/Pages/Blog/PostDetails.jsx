@@ -3,9 +3,6 @@ import {
     FaRegClock,
     FaUser,
     FaRegCommentDots,
-    FaFacebookF,
-    FaTwitter,
-    FaInstagram,
 } from "react-icons/fa";
 import { useParams } from "react-router-dom";
 import BlogFooter from "./BlogFooter";

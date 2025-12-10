@@ -4,7 +4,7 @@ import Navbar from "../Home/Navbar";
 import { FaHome } from "react-icons/fa";
 import { useParams, Link } from "react-router-dom";
 import { posts } from "./Blogs"; 
-import PostDetails from "./postDetails";
+import PostDetails from "./PostDetails";
 
 const PostDetailsmainpg = () => {
   const { id } = useParams();
